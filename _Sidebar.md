@@ -7,4 +7,7 @@
 [Оружие и стрельба](https://github.com/Vallat/Ashen-Sky/wiki/Оружие-и-стрельба)
 
 [Броня и защита](https://github.com/Vallat/Ashen-Sky/wiki/Броня-и-защита)
+
+[Ранения и Медицина]
+(https://github.com/Vallat/Ashen-Sky/wiki/Ранения-и-медицина)
 </body>
