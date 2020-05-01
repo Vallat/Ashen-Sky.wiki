@@ -8,6 +8,5 @@
 
 [Броня и защита](https://github.com/Vallat/Ashen-Sky/wiki/Броня-и-защита)
 
-[Ранения и медицина]
-(https://github.com/Vallat/Ashen-Sky/wiki/Ранения-и-медицина)
+[Ранения и медицина](https://github.com/Vallat/Ashen-Sky/wiki/Ранения-и-медицина)
 </body>
