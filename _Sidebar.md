@@ -2,6 +2,8 @@
 
 ![**Основы**](https://i.imgur.com/WW18Bvj.png)
 
+[Управление](https://github.com/Vallat/Ashen-Sky/wiki/Управление)
+
 [Черты, атрибуты и навыки](https://github.com/Vallat/Ashen-Sky/wiki/Черты,-атрибуты-и-навыки)
 
 [Опыт, ранги и достижения](https://github.com/Vallat/Ashen-Sky/wiki/Опыт,-ранги-и-достижения)
