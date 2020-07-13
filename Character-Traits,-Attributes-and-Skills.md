@@ -21,7 +21,7 @@ Each trait either boosts or reduces your attributes. Right now you're limited to
 The attributes are:
 
 ### Strength
-This attribute represents your character's literal muscle mass - his ability to cause massive damage with his unarmed and melee attacks, endure received damage for longer (a beefcake and a wimp will suffer differently from the same type and amount of damage), move heavy weights and fire weapons with high recoil effortlessly.
+This attribute represents your character's pure muscle mass - his ability to cause massive damage with his unarmed and melee attacks, endure received damage for longer (a beefcake and a wimp will suffer differently from the same type and amount of damage), move heavy weights and fire weapons with high recoil effortlessly.
 
 ### Health
 This attribute represents the condition of your character's cardiovascular, respiratory and nervous systems, i.e. how long your character can stay alive in hazardous environments or under high pressure. High Health stat allows your character to run for much longer, lose consciousness from trauma less frequently, reduces your chances of dying from critical hits and negates some hazardous effects of anomalies.
