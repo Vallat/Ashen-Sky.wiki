@@ -29,7 +29,7 @@ To load a weapon, simply click on it with a mag. To unload, hold and drag the we
 If you need to unload a weapon completely (empty the chamber), simply drag it onto your other hand again after removing the mag. To unjam a weapon, you'll have to remove the mag and empty the chamber, then put the mag in again.
 
 ## Shooting a Gun
-Pistols are the simplest of firearms presented in Ashen Sky, as they can be shot with one hand without any issues. Every other type of firearm requires you to wield it in both hands by pressing RMB on the weapon. If you fail to do this, the recoil will be too much to handle (unless your Strength attribute is high enough).
+Pistols are the simplest of firearms presented in Ashen Sky, as they can be shot with one hand without any issues. Every other type of firearm requires you to wield it in both hands by pressing RMB on the weapon. If you do not do this, the recoil will be too much to handle (unless your Strength attribute is exceptionally high).
 
 ![](https://media.discordapp.net/attachments/702125378583396394/702149455004303370/unknown.png)
 
