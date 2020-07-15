@@ -81,7 +81,7 @@ Type II of healing stimpacks is much more effective, but it costs 4 times the am
 
 > This is the bandage. Helps you stop a bleeding.
 
-* Medical kit - bread and butter of any trained doctor. Medical kit includes several long-lasting drugs and tools to quickly patch up a crippled limb or a serious wound. However, the number of uses of this kit to tend to wounds (not crippled limbs, but actual wounds) is limited per person and resets after a blowout. Does that not sound logical to you? We don't care. Such is the balance.
+* Medical kit - bread and butter of any trained doctor. Medical kit includes several long-lasting drugs and tools to quickly patch up a crippled limb or a serious wound. However, the number of uses of this kit for tending to wounds (not crippled limbs, but actual wounds) is limited per person and resets after a blowout. Does that not sound logical to you? We don't care. Such is the balance.
 
 ![](https://media.discordapp.net/attachments/702125378583396394/705452593706696704/unknown.png)
 
