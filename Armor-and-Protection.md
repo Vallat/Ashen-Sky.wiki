@@ -5,7 +5,7 @@ Armor in Ashen Sky does what you'd expect from it - protects you from harm. It c
 There are two kinds of vests in the game: light and heavy. Both have their pros and cons:
 
 **Light armor vests** are made from lightweight and flexible materials, such as kevlar and aramid. They usually provide ballistic protection ranging from class II (can stop buckshot and weak pistol rounds such as 9x18 and .45 ACP) to class IV (can stop weaker intermediate rifle rounds and armor-piercing pistol rounds).
->Keep in mind that the russian GOST for body armor is being used for reference here, which is different from the western classification for armor. 
+>Keep in mind that the Russian GOST for body armor is being used for reference here, which is different from the western classification for armor. 
 
 This type of armor has the following qualities:
 * Much lighter weight compared to heavy armor
