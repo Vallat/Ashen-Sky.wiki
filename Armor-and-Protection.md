@@ -10,7 +10,7 @@ There are two kinds of vests in the game: light and heavy. Both have their pros 
 This type of armor has the following qualities:
 * Much lighter weight compared to heavy armor
 * Affordable price
-* Almost no addional protection from non-ballistic and non-cutting damage (shrapnel, knives)
+* Almost no additional protection from non-ballistic and non-cutting damage (shrapnel, knives)
 * Rounds that don't penetrate this armor can still apply blunt damage to the wearer (depending on cartridge)
 * It will take much longer for this type of armor to wear out
 
