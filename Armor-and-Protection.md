@@ -74,7 +74,7 @@ Your arms and legs can be protected with either full protective suits that cover
 
 ![](https://media.discordapp.net/attachments/702125378583396394/703608568942821376/unknown.png)
 
-> Just like heavy armor vests, these armor pieces leave you vulnerable for flanking (50% chance to absorb damage from the sides) and leave you completely defenseless from the back.
+> Even less all-rounded than heavy vests, these armor pieces leave you vulnerable for flanking (50% chance to absorb damage from the sides) and leave you completely defenseless from the back.
 
 Most arm guards and leg guards are bulletproof, and can be compared to light armor vests in damage resistance. There are also police arm guards and leg guards available, specially designed for deflecting various melee attacks but completely ineffective against firearms. They're cheaper than ballistic armor and are perfect for fighting in melee and against mutants.
 
