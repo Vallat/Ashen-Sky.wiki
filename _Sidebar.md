@@ -14,3 +14,9 @@
 
 [Ранения и медицина](https://github.com/Vallat/Ashen-Sky/wiki/Ранения-и-медицина)
 </body>
+
+## Pindosi wiki
+[Control Scheme](https://github.com/Vallat/Ashen-Sky/wiki/Control-Scheme)
+[Traits, Attributes, Skills](https://github.com/Vallat/Ashen-Sky/wiki/Character-Traits,-Attributes-and-Skills)
+[Experience, Ranks, Achievements](https://github.com/Vallat/Ashen-Sky/wiki/Experience,-Ranks-and-Achievements)
+[Guns and Combat](https://github.com/Vallat/Ashen-Sky/wiki/Guns-and-Combat)
