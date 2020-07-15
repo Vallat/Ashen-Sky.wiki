@@ -23,3 +23,5 @@
 [Experience, Ranks, Achievements](https://github.com/Vallat/Ashen-Sky/wiki/Experience,-Ranks-and-Achievements)
 
 [Guns and Combat](https://github.com/Vallat/Ashen-Sky/wiki/Guns-and-Combat)
+
+[Armor and Protection](https://github.com/Vallat/Ashen-Sky/wiki/Armor-and-Protection)
