@@ -25,3 +25,5 @@
 [Guns and Combat](https://github.com/Vallat/Ashen-Sky/wiki/Guns-and-Combat)
 
 [Armor and Protection](https://github.com/Vallat/Ashen-Sky/wiki/Armor-and-Protection)
+
+[Injuries and Medicine](https://github.com/Vallat/Ashen-Sky/wiki/Injuries-and-Medicine)
