@@ -78,6 +78,7 @@ Your arms and legs can be protected with either full protective suits that cover
 
 Most arm guards and leg guards are bulletproof, and can be compared to light armor vests in damage resistance. There are also police arm guards and leg guards available, specially designed for deflecting various melee attacks but completely ineffective against firearms. They're cheaper than ballistic armor and are perfect for fighting in melee and against mutants.
 
+![](https://cdn.discordapp.com/attachments/702125378583396394/703611533950976030/unknown.png)
 ![](https://media.discordapp.net/attachments/702125378583396394/703611604993966101/unknown.png)
 
 _Here you can see the police versions of arm guards and leg guards._
