@@ -1,5 +1,5 @@
 # Controls
-![](https://camo.githubusercontent.com/8b82265ffda817eb97394b7b641f71bae183ad61/68747470733a2f2f692e696d6775722e636f6d2f433244716750732e706e67)
+![](https://i.imgur.com/P30zfIW.png)
 
 Here you can see all the hotkeys for Ashen Sky. Memorize them. Some explanation will be given below. If you disable the hotkeys, you'll be left with standard SS13 controls.
 ## How to toggle hotkeys
