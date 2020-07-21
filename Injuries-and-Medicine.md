@@ -49,7 +49,7 @@ Every cloud has a silver lining - almost every injury can be treated with the ri
 
 > This is the injector. The label reads "medstim, type II".
 
-Type II of healing stimpacks is much more effective, but it costs 4 times the amount of a regular one.
+Type II of healing stimpacks is much more effective, but it costs 4 times the amount that you'd pay for a regular one.
 
 * Morphite is a powerful painkiller, designed for use in modern combat environments. It dulls all sensations, allowing you to ignore even the most serious injuries and fight almost as if you weren't injured at all. Because of the chemical structure of this drug, it is not advisable to use on people with light wounds or no wounds at all.
 
