@@ -32,7 +32,7 @@ Don't underestimate this attribute - it affects your medical and crafting skills
 ### Agility
 This attribute affects your character's ability to hit their target with an attack, their movement speed, chance to dodge an incoming attack in melee, and also avoid some anomalies before they can hurt you. High encumbrance reduces this attribute greatly, so keep an eye on how much weight you're carrying.
 
-> Because all skills are added up with your Intelligence and Agility attributes, they are much harder to boost than your Strength and Health.
+> Because all skills are added up with your Intellect and Agility attributes, they are much harder to boost than your Strength and Health.
 
 ## Looking At Your Attributes
 Indicators highlighted in red on the screenshot show your attributes. Clicking on each of the four gauges will provide you with a description of how your own character feels about a certain attribute.
