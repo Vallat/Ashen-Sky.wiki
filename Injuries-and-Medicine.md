@@ -1,5 +1,5 @@
 # Injuries and their Consequences
-All damage that your character can receive in Ashen Sky is divided in several categories, each caregory having its own unique effects. The main difference from most SS13 medical systems is that there is no way of getting effective and quick treatment. Most medicine available to the player is made for not letting your character succumb to the wounds and ease their suffering, NOT for providing immediate treatment. It doesn't mean that there are no means of healing a wound at all, rather all medicine has limited effects and applies them slowly, making full rehabilitation a real chore.
+All damage that your character can receive in Ashen Sky is divided in several categories, each caregory having its own unique effects. The main difference from most SS13 medical systems is that there is no way of getting effective and quick treatment. Most medicine available to the player is made for not letting your character succumb to the wounds and ease their suffering, NOT for providing immediate treatment. It doesn't mean that there are no means of healing a wound at all, rather all medicine has limited effects and applies them slowly, making full rehabilitation a real challenge.
 
 ## Character's Condition
 Your character's physical condition is displayed in the upper-right part of the HUD:
