@@ -26,13 +26,13 @@ This attribute represents your character's pure muscle mass - his ability to cau
 ### Health
 This attribute represents the condition of your character's cardiovascular, respiratory and nervous systems, i.e. how long your character can stay alive in hazardous environments or under high pressure. High Health stat allows your character to run for much longer, lose consciousness from trauma less frequently, reduces your chances of dying from critical hits and negates some hazardous effects of anomalies.
 
-### Intellect
-Don't underestimate this attribute - it affects your medical and crafting skills, but most importantly, it is used when attempting to examine your surroundings (which is the second most important anomaly detecting method after throwing bolts). Characters with low Intellect stat will not notice the majority of anomalies in front of them, while even one mistake can lead to immediate death. This creates a need to have a special guide in your team - a character with very high Intellect who can spot most anomalies at a glimpse.
+### Intelligence
+Don't underestimate this attribute - it affects your medical and crafting skills, but most importantly, it is used when attempting to examine your surroundings (which is the second most important anomaly detecting method after throwing bolts). Characters with low Intelligence stat will not notice the majority of anomalies in front of them, while even one mistake can lead to immediate death. This creates a need to have a special guide in your team - a character with very high Intelligence who can spot most anomalies at a glimpse.
 
 ### Agility
 This attribute affects your character's ability to hit their target with an attack, their movement speed, chance to dodge an incoming attack in melee, and also avoid some anomalies before they can hurt you. High encumbrance reduces this attribute greatly, so keep an eye on how much weight you're carrying.
 
-> Because all skills are added up with your Intellect and Agility attributes, they are much harder to boost than your Strength and Health.
+> Because all skills are added up with your Intelligence and Agility attributes, they are much harder to boost than your Strength and Health.
 
 ## Looking At Your Attributes
 Indicators highlighted in red on the screenshot show your attributes. Clicking on each of the four gauges will provide you with a description of how your own character feels about a certain attribute.
@@ -42,7 +42,7 @@ Indicators highlighted in red on the screenshot show your attributes. Clicking o
 ![](https://cdn.discordapp.com/attachments/702125378583396394/702138332288778340/unknown.png)
 
 ## Skills
-Another thing to consider when creating your character is their skills. Skills are bonuses which are added to your Intellect or Agility attributes to calculate your chances of successfully performing an action. For example, when shooting a pistol or an SMG your chance of hitting something will depend on your Small Arms skill + your Agility attribute combined. When trying to heal someone your Medicine skill + your Intellect attribute will be used. This means that highly agile or clever characters can compensate their lack of skills with their high attributes.
+Another thing to consider when creating your character is their skills. Skills are bonuses which are added to your Intelligence or Agility attributes to calculate your chances of successfully performing an action. For example, when shooting a pistol or an SMG your chance of hitting something will depend on your Small Arms skill + your Agility attribute combined. When trying to heal someone your Medicine skill + your Intelligence attribute will be used. This means that highly agile or clever characters can compensate their lack of skills with their high attributes.
 The skills are:
 
 ### Small Arms (Agility)
@@ -57,10 +57,10 @@ Effective usage of machine guns and grenade launchers.
 ### Fighting (Agility)
 Effective usage of your own fists or melee weapons in close combat. High Fighting skill also increases the damage dealt with melee attacks.
 
-### Medicine (Intellect)
+### Medicine (Intelligence)
 Effective usage of different drugs, ability to make quick injections, stop bleeding, resuscitate someone with an adrenaline shot and tend to crippled limbs with a special medical kit.
 
-### Hand Work (Intellect)
+### Hand Work (Intelligence)
 Effective usage of resources and tools to craft improvised items (wooden barricades, splints, homemade shotgun shells, etc.) or repair old ones.
 
 ## Looking At Your Skills
