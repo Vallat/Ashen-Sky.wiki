@@ -1,5 +1,6 @@
 # Controls and HUD
 ![](https://cdn.discordapp.com/attachments/331409083779252225/757128564721057823/unknown.png)
+
 This is the game's HUD. You can find out what each element of the HUD does below:
 1) These indicators represent your character's attributes (from top left: strength(ST), health(HT), intelligence(IN), dexterity(DX)). Clicking on each individual indicator will show a message explaining how your own character feels about this specific attrubute. You can read more on this topic in the article titled "Traits, Attributes, Skills".
 2) This doll represents your character's physical condition. The color of individual limbs changes based on received damage (if a limb starts to bleed it will be highlighed with a blinking red light), the background color changes based on the general condition of your character. Click on the doll to get more info on each limb's condition.
