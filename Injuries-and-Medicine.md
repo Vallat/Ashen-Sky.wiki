@@ -27,10 +27,10 @@ This category is unique for different reasons:
 
 ## Effects of Injuries
 Every type of damage inflicted to your character builds up **Stun** - an effect which is created to simulate disorientation and shock from pain for a short duration after getting wounded.
-The **Injuries** themselves reduce your character's readiness for combat, affecting their Intellect and Agility attributes. Depending on your Health stat and pure luck, a character can die much earlier than expected and suffer a lot worse from wounds, or live long enough to barely be able to walk from all the damage they had withstood. Moreover, great damage can turn limbs into a crippled state, in which they become almost completely unusable. Your character won't be able to pick up and use items with a crippled arm, one crippled leg slows them down considerably, two crippled legs make them lose their balance and force them to move around by crawling.
+The **Injuries** themselves reduce your character's readiness for combat, affecting their Intelligence and Agility attributes. Depending on your Health stat and pure luck, a character can die much earlier than expected and suffer a lot worse from wounds, or live long enough to barely be able to walk from all the damage they had withstood. Moreover, great damage can turn limbs into a crippled state, in which they become almost completely unusable. Your character won't be able to pick up and use items with a crippled arm, one crippled leg slows them down considerably, two crippled legs make them lose their balance and force them to move around by crawling.
 
 **Stun** effect builds up and disappears much quicker. The higher the received damage - the higher the Stun, though some damage types cause a lot less Stun while having the same damage values. For example, cuts will cause a lot more Stun to build up than stabs with the same damage output. Rounds with high stopping power also cause more Stun to build up - 9x18 fired from a Makarov PM will cause more Stun than a 7.65x25 Tokarev. Hollow Point rounds cause more Stun than their generic counterparts. Stun effect disappers depending on how high your character's Health attribute is, it generally takes several seconds to fully disappear. Stun applies the following effects to the target:
-* Reduction in Intellect and Agility
+* Reduction in Intelligence and Agility
 * Loss of balance which can cause characters to fall down when trying to sprint
 * Blurry vision, ringing in ears
 * Complete knockout in case if Stun buildup is exceptionally high
