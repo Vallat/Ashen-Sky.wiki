@@ -3,14 +3,14 @@ You'll begin creating your new character with setting their appearance and trait
 
 > **WARNING!** Resetting your character causes you to lose all the acquired experience and all of the items that you had gathered and you can only join as your saved character ONCE per launch. Players are expected to value the lives of their characters, otherwise they will have to choose a new, less experienced character to play as.
 
-![](https://media.discordapp.net/attachments/702125378583396394/702555901751722014/unknown.png?width=391&height=458)
+![](https://media.discordapp.net/attachments/702125378583396394/702555901751722014/unknown.png)
 
 _This is the character setup screen._
 
 ## Setting Up Your Character's Traits
 Each character possesses a unique set of traits which reflects their previous life outside the Zone. You can access the traits setup menu in the "Traits" tab. There you will see four different traits that you can set for your character. Each of these traits boosts or reduces the skills and attributes of your character. **You won't see the exact numbers anywhere** - you can only guess how well your character performs in a certain field.
 
-![](https://media.discordapp.net/attachments/702125378583396394/702130666178871327/unknown.png?width=391&height=458)
+![](https://media.discordapp.net/attachments/702125378583396394/702130666178871327/unknown.png)
 
 _Pressing the [?] button will give you a short description of the trait that you have chosen._
 
@@ -37,7 +37,7 @@ This attribute affects your character's ability to hit their target with an atta
 ## Looking At Your Attributes
 Indicators highlighted in red on the screenshot show your attributes. Clicking on each of the four gauges will provide you with a description of how your own character feels about a certain attribute.
 
-![](https://media.discordapp.net/attachments/702125378583396394/702556400768909363/unknown.png?width=486&height=458)
+![](https://media.discordapp.net/attachments/761669334497099786/761674352122789918/unknown.png)
 
 ![](https://cdn.discordapp.com/attachments/702125378583396394/702138332288778340/unknown.png)
 
