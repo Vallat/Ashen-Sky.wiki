@@ -66,7 +66,7 @@ Effective usage of resources and tools to craft improvised items (wooden barrica
 ## Looking At Your Skills
 By pressing the button highlighted in red on the screenshot below, you can examine your character's skills.
 
-![](https://cdn.discordapp.com/attachments/702125378583396394/702556681158262855/unknown.png)
+![](https://media.discordapp.net/attachments/761669334497099786/761674507303780412/unknown.png)
 
 ![](https://cdn.discordapp.com/attachments/702125378583396394/702142555512373309/unknown.png)
 
