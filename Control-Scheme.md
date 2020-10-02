@@ -1,5 +1,14 @@
+# Interactive lobby
+![](https://media.discordapp.net/attachments/761669334497099786/761669349719015424/unknown.png)
+Lobby picture is interactive, and putting your cursor over the specific areas will start an animation, hinting at which elements can be clicked on. There are four such elements in total:
+1) Nameless stalker - character setup and hotkeys;
+2) Anomalous forest - enter the game;
+3) Backpack - loadout and experience of the character;
+4) Diary - player achievements.
+
 # Controls and HUD
 ![](https://cdn.discordapp.com/attachments/331409083779252225/757128564721057823/unknown.png)
+_Attribute indicators are outdated, although everything else is fine, make sure to check further wiki categories_
 
 This is the game's HUD. You can find out what each element of the HUD does below:
 1) These indicators represent your character's attributes (from top left: strength(СИЛ), health(ЗДР), intelligence(ИНТ), agility(ЛОВ)). Clicking on each indicator shows a message explaining how your own character feels about this specific attrubute. You can read more on this topic in the article titled "Traits, Attributes, Skills".
@@ -23,19 +32,9 @@ This is the game's HUD. You can find out what each element of the HUD does below
 17) Use this button to throw an item in your active hand.
 
 # Hotkeys
-![](https://i.imgur.com/P30zfIW.png)
+![](https://media.discordapp.net/attachments/761669334497099786/761671503191343155/unknown.png)
 
-Here you can see all the hotkeys for Ashen Sky. Memorize them. Some explanation will be given below. If you disable the hotkeys, you'll be left with standard SS13 controls.
-## How to toggle hotkeys
-1. Press TAB. This will enable/disable hotkeys.
-2. Before pressing TAB for the first time (for each session), ensure that your keyboard layout is set to English. This is a problem due to BYOND and it cannot be fixed in any way. If your language was set to something other than English, you'll have to rejoin the server and do it again.
-
-
-Hotkey tips:
-
-Black = No additional keys required
-
-Violet = Ctrl + Key (F - Fixed Direction, Ctrl + F - Examine surroundings)
+In the character setup, you can set up your own hotkeys. After joining the game, they should be active by default.
 
 ## Interactions using the Mouse
 >Before we get to this section, a reminder that pressing MMB allows you to look further into one of the four directions.
@@ -51,6 +50,7 @@ Mouse controls are generally intuitive, but here are some examples:
 2. Pressing RMB on an ammo container makes you pull out one round.
 3. Pressing LMB on the big eye button on your HUD makes your character only look into one direction (the one that he was facing), pressing RMB on the same button makes you examine your surroundings.
 4. RMB in a direction turns your character there.
+5. Pressing Shift+RMB will point at something.
 
 >Some obstacles can be climbed over by dragging your character onto them.
 
