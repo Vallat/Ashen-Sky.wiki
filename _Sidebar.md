@@ -13,6 +13,8 @@
 [Броня и защита](https://github.com/Vallat/Ashen-Sky/wiki/Броня-и-защита)
 
 [Ранения и медицина](https://github.com/Vallat/Ashen-Sky/wiki/Ранения-и-медицина)
+
+[Группы и фракции](https://github.com/Vallat/Ashen-Sky/wiki/Группы-и-фракции)
 </body>
 
 ## Pindosi wiki
