@@ -1,1 +1,1 @@
-[Discord](https://discord.gg/ZaFSpFZ)
+[Discord](https://discord.gg/wV6w76Z)
