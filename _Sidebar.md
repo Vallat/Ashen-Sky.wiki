@@ -17,7 +17,7 @@
 [Группы и фракции](https://github.com/Vallat/Ashen-Sky/wiki/Группы-и-фракции)
 </body>
 
-## Pindosi wiki
+## English wiki
 [Control Scheme](https://github.com/Vallat/Ashen-Sky/wiki/Control-Scheme)
 
 [Traits, Attributes, Skills](https://github.com/Vallat/Ashen-Sky/wiki/Character-Traits,-Attributes-and-Skills)
